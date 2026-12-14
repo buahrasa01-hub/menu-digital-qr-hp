@@ -2,7 +2,7 @@
 
 Panduan tertulis pendamping tutorial YouTube channel **Bu Ah**: membuat menu digital QR untuk warung dari HP, gratis, tanpa cetak ulang setiap kali harga berubah.
 
-Video: menyusul
+Video: https://youtu.be/no-OF1yh9MU
 
 Konsep kunci: **satu QR menunjuk ke link tetap, isi di belakang link bebas diubah.** Harga berubah, menu habis, ada promo — ubah isinya dari HP, QR yang sudah terpasang tetap sama.
 
